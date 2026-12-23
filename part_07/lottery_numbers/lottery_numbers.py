@@ -1,0 +1,16 @@
+from random import sample
+
+def lottery_numbers(amount: int, lower: int, upper: int):
+
+    number_pool = list(range(lower, upper))
+    weekly_draw = sample(number_pool, amount)
+
+    return sorted(weekly_draw)
+
+
+# Write your solution here
+
+
+if __name__ == "__main__":
+    for number in lottery_numbers(7, 0, 40):
+        print(number)
